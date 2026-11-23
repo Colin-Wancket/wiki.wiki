@@ -5,5 +5,5 @@
 <https://www.youtube.com/>
 
 ## Link naar een andere pagina
-[[Home]]  
+[[Homepage|Home]]  
 [[Images]]
