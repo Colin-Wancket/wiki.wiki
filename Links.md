@@ -3,3 +3,7 @@
 ## Link naar een externe webpagina
 [Howest](https://www.howest.be/en)  
 <https://www.youtube.com/>
+
+## Link naar een andere pagina
+[[Home]]  
+[[Images]]
