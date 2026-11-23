@@ -1,0 +1,1 @@
+# Hoe voeg ik images toe aan mijn WIKI?
