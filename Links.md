@@ -6,4 +6,4 @@
 
 ## Link naar een andere pagina
 [[Homepage|Home]]  
-[[Images]]
+[[Images#Hoe-voeg-ik-images-toe-aan-mijn-WIKI?]]
